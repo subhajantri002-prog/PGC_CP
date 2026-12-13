@@ -1,0 +1,9 @@
+Workers,Method,Average Time (seconds),Logical Payload per Worker (bytes)
+2,All-Reduce,0.024398,2097152
+2,Top-K Compression,0.029882,629136
+2,Gradient Fusion,0.01748,2097152
+2,Quantized Aggregation,0.010339,524292
+4,All-Reduce,0.002635,2097152
+4,Top-K Compression,0.036091,629136
+4,Gradient Fusion,0.00473,2097152
+4,Quantized Aggregation,0.017328,524292
